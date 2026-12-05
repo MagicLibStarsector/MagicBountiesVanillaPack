@@ -2,7 +2,7 @@
 
 ### Edit
 # Your mod name. 
-MOD_FOLDER_NAME="Locked-and-Loaded"
+MOD_FOLDER_NAME="MagicBountiesVanillaPack"
 echo "Folder name will be $MOD_FOLDER_NAME"
 ###
 

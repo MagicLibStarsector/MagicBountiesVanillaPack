@@ -1,8 +1,8 @@
 {
-  "modName": "Locked and Loaded",
-  "masterVersionFile": "https://raw.githubusercontent.com/MagicLibStarsector/LockedAndLoaded/main/lockedandloaded.version",
-  "directDownloadURL": "https://github.com/MagicLibStarsector/LockedAndLoaded/releases/latest/download/Locked-and-Loaded.zip",
-  "changelogURL": "https://raw.githubusercontent.com/MagicLibStarsector/LockedAndLoaded/master/CHANGELOGS.txt",
+  "modName": "Magic Bounties: Vanilla Pack",
+  "masterVersionFile": "https://raw.githubusercontent.com/MagicLibStarsector/MagicBountiesVanillaPack/main/lockedandloaded.version",
+  "directDownloadURL": "https://github.com/MagicLibStarsector/MagicBountiesVanillaPack/releases/latest/download/MagicBountiesVanillaPack.zip",
+  "changelogURL": "https://raw.githubusercontent.com/MagicLibStarsector/MagicBountiesVanillaPack/main/CHANGELOGS.txt",
   "modThreadId": "23129",
   #"modNexusId": "10",
   "modVersion":

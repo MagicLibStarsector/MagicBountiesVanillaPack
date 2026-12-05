@@ -1,4 +1,4 @@
-# Locked And Loaded
+# Magic Bounties: Vanilla Pack (formerly Locked and Loaded)
 
 This mod adds 20+ unique bounties to the Magic Bounty boards. Some offer interesting rewards, other simply a challenge, or a bit of story to get involved with.
 

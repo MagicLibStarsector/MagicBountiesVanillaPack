@@ -1,4 +1,5 @@
 Version 1.0.2 (December 4, 2026):
+- Renamed to Magic Bounties: Vanilla Pack (formerly Locked and Loaded)
 - Updated for Starsector 0.98.5a
 - Fixed "Stop the stream of shameless slander" (VIC) being offered without the VIC and Hegemony reputation it requires
 - Fixed "Payback for back-stabbing" being offered at almost every market instead of only at independent markets and player colonies
