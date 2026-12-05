@@ -1,0 +1,13 @@
+.psd$
+.ai$
+.afphoto$
+^.circleci
+DO_NOT_USE
+.gradle
+^gradle
+.flac$
+banner.png$
+.github/
+media/
+^release_checklist.md$
+^lockedandloaded.version$
