@@ -2,13 +2,13 @@
   "modName": "Locked and Loaded",
   "masterVersionFile": "https://raw.githubusercontent.com/MagicLibStarsector/LockedAndLoaded/main/lockedandloaded.version",
   "directDownloadURL": "https://github.com/MagicLibStarsector/LockedAndLoaded/releases/latest/download/Locked-and-Loaded.zip",
-  "changelogURL": "https://raw.githubusercontent.com/MagicLibStarsector/LockedAndLoaded/master/CHANGELOGS.md",
+  "changelogURL": "https://raw.githubusercontent.com/MagicLibStarsector/LockedAndLoaded/master/CHANGELOGS.txt",
   "modThreadId": "23129",
   #"modNexusId": "10",
   "modVersion":
     {
       "major": "1",
       "minor": "0",
-      "patch": "1"
+      "patch": "2"
     }
 }

@@ -3,9 +3,9 @@
   "name": "Locked and Loaded",
   "author": "Modding Community",
   "utility": "true",
-  "version": { "major": "1", "minor": "0", "patch": "1" },
+  "version": { "major": "1", "minor": "0", "patch": "2" },
   "description": "A professional underground network of mercs, assassins and guns-for-hire looking for jobs.\n\nThanks to all contributors: AlexAtheos, Avanitia, JRG, NuclearStudent, psiklaw, Swagumenium, Wisp",
-  "gameVersion": "0.98a-RC7",
+  "gameVersion": "0.98.5a-RC9",
   "dependencies": [
     {
       "id": "MagicLib",

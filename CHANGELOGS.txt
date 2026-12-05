@@ -1,57 +1,61 @@
-Locked and Loaded
+Version 1.0.2 (December 4, 2026):
+- Updated for Starsector 0.98.5a
+- Fixed "Stop the stream of shameless slander" (VIC) being offered without the VIC and Hegemony reputation it requires
+- Fixed "Payback for back-stabbing" being offered at almost every market instead of only at independent markets and player colonies
+- Fixed "Reject modernity, embrace tradition" being offered at every market, including Persean League ones
+- Fixed the "Organ donor escort" target's comm reply reading "he have been assigned"
 
-# 0.12.1
-Fixed some bounties using the Neutral faction instead of ML_Bounty faction.
+Version 1.0.1 (April 9, 2025):
+- Updated for Starsector 0.98a
+- Fixed some typos
 
-# 0.12
+Version 1.0.0 (February 15, 2024):
+- Updated for Starsector 0.97a
+- Added bounty "histidine_missile"
 
-Fixed yet another bunch of small mistakes such as typos in the factions or variants IDs.
-Some minor improvements to the bounty texts.
+Version 0.13.0 (May 8, 2023):
+- Updated for Starsector 0.96a and MagicLib 1.0.0
 
-# 0.11
+Version 0.12.1:
+- Fixed some bounties using the Neutral faction instead of ML_Bounty faction
 
-[RC2]
-Fixed a typo in a ship variant.
-Updated captain skill priotities for several bounties.
-Added:
-"tart_rogue"
+Version 0.12:
+- Fixed yet another bunch of small mistakes such as typos in the factions or variants IDs
+- Some minor improvements to the bounty texts
 
-Updated to MagicLib 0.41
-Several bounties now have devious flagship loadouts.
-Added:
-"tart_takeover"
-"tart_diversion"
+Version 0.11:
+- Updated to MagicLib 0.41
+- Several bounties now have devious flagship loadouts
+- Updated captain skill priorities for several bounties
+- Fixed a typo in a ship variant
+- Added bounties "tart_takeover", "tart_diversion" and "tart_rogue"
 
-# 0.10
+Version 0.10:
+- Fixed some typos and missing elements (blacklists, variants etc)
+- Added bounty "alexatheos_culann_scavs"
 
-[RC2]
-Fixed some typos and missing elements (blacklists, variants etc)
-Added:
-"alexatheos_culann_scavs"
-
-# Initial release:
-
-"tart_upstart"
-"tart_competition"
-"tart_organs"
-"tart_searchlight"
-"tart_cleanup"
-"tart_attention"
-"tart_head"
-"wisp_find_fubar"
-"avan_devilish_astronauts" (requires Diable Avionics)
-"alexatheos_cruor_penal"
-"klaw_rogue_tt_fleet"
-"alexatheos_derelict_researcher"
-"alexatheos_serrots_wild_ride"
-"jrg_gens_baby"
-"wisp_corpEsp_I"
-"wisp_corpEsp_II"
-"wisp_corpEsp_III"
-"wisp_corpEsp_IV"
-"wisp_corpEsp_V-a"
-"wisp_corpEsp_V-b"
-"nuke_kill_a_poet"
-"nuke_break_Nova_Maxios"
-"swag_redline"
-"nuke_directors_cut_vic" (requires VIC)
+Initial release:
+- "tart_upstart"
+- "tart_competition"
+- "tart_organs"
+- "tart_searchlight"
+- "tart_cleanup"
+- "tart_attention"
+- "tart_head"
+- "wisp_find_fubar"
+- "avan_devilish_astronauts" (requires Diable Avionics)
+- "alexatheos_cruor_penal"
+- "klaw_rogue_tt_fleet"
+- "alexatheos_derelict_researcher"
+- "alexatheos_serrots_wild_ride"
+- "jrg_gens_baby"
+- "wisp_corpEsp_I"
+- "wisp_corpEsp_II"
+- "wisp_corpEsp_III"
+- "wisp_corpEsp_IV"
+- "wisp_corpEsp_V-a"
+- "wisp_corpEsp_V-b"
+- "nuke_kill_a_poet"
+- "nuke_break_Nova_Maxios"
+- "swag_redline"
+- "nuke_directors_cut_vic" (requires VIC)

@@ -133,7 +133,7 @@
 
         "job_name": "Organ donor escort",
         "job_description": "You notice a meandering message with a hefty reward posted by a Tri-Tachyon law firm:\n\"We represent a husband and a father, a scholar and an esteemed senior member of the College for Universal Prosperity think tank. To everyone's dismay, he has fallen ill and is in need of a heart transplant. A man of his stature had several tank-grown spares to precisely provide that relief, however for unknown reasons those organs revealed themselves to be defective and unusable.\nBut all is not lost for our client as a compatible healthy donor has been found. While it would be unconscionable to harm one person to save the life of another, it happens that the donor currently serves as a crewmember on the ==$shipName==, a patrol flagship currently operating in the ==$system system== within the ==$faction== navy.\nThis occupation is obviously a hazardous one, therefore we have been mandated by our client to hire a modest protection team to, should the worst happen, recover the donor's body, stabilize its condition and send it back to us through appropriate means. While any loss of life is a tragedy, this person could still spare another family terrible grief, provided their remains are delivered before the worst happens.\nOur client is ready to show themselves to be considerably generous toward the professional outfit that would ensure their timely recovery.\"\nAppended to the message is a lengthy contract to sign as well as medical documents detailing the genetic signature of the donor body you will need to recover.",
-        "job_comm_reply": "Nothing out of the ordinary happens during your exchange with the fleet's captain. If anything, $heSheThey have been assigned to pretty uneventful patrols for the past few months.",
+        "job_comm_reply": "Nothing out of the ordinary happens during your exchange with the fleet's captain. If anything, $hisHerTheir fleet has been assigned to pretty uneventful patrols for the past few months.",
         "job_intel_success": "Your team inspects the wreckage and start sorting the bodies. It is a gruesome operation in zero-g as the scan requires a clean tissue sample. Fortunately, you get confirmation the body has been found in a secured room near the CIC after only a few dozen corpses were processed. No one asks why this mysterious donor seems to have a fresh gunshot wound.\nOut of curiosity you zoom on the name on the uniform. \"Lt Marcus H. Worthyson\". Your intelligence officer mutters some profanity.\nAfter further inquiries, you learn that they are the estranged youngest son of a wealthy and influential grey eminence from the League's political spheres. The cutthroat dealings of his father had lead Marcus to publicly sever all relations with him and join the Navy to atone for his passive complicity. It also happens that Mr. Worthyson senior is a very old man with rumored health troubles...",
         "job_difficultyDescription": "auto",
         "job_deadline":120,
@@ -410,7 +410,7 @@
 
     "tart_takeover":{
 
-      "trigger_market_id": ["independent", "player"],
+      "trigger_marketFaction_any": ["independent", "player"],
       "trigger_market_minSize": 4,
       "trigger_min_fleet_size": 90,
 
@@ -1198,7 +1198,7 @@
     "target_elite_skills": -1,
     "target_skill_preference": "GENERIC",
     "fleet_name": "Fubar's Caravan",
-    "fleet_faction": "pirate",
+    "fleet_faction": "pirates",
     "fleet_flagship_variant": "buffalo2_Fighter_Support",
     "fleet_flagship_name": "'New' New Turil",
     "fleet_flagship_recoverable": true,
@@ -1763,8 +1763,8 @@
     "trigger_min_days_elapsed": 0,
     "trigger_weight_mult": 1,
     "trigger_playerRelationship_atLeast": {
-      "VIC": 0.5 ,
-	    "Hegemony": 0.2,
+      "vic": 0.5 ,
+	    "hegemony": 0.2,
     },
     "job_name": "Stop the stream of shameless slander",
     "job_description": "This particular posting seems just a little bit strange from a first glance. It's an extremely rare sight to find a job offer from someone most likely affiliated with VIC in broad daylight in such sort of networks, but here we are, even if they try to hide the tracks as much as possible and label themselves as \"anonymous benefactor protecting corporate interests\". Perhaps, the corps' own hands are too full of other things to take care of? Or someone does indeed wish to earn the Conglomerate's favour by these sort of means for whatever reason. Nonetheless, no matter what the truth is, the reward looks enticing enough to consider the offer. \n\"A not really promising documentary series filmmaker from Hegemony has been building their questionable publicity by portraying the VIC in an unfavorable light, using, as they say, \"extensive anonymous interviews\", \"confidential footage\", and the so called \"leaked corporate plans\". As one can easily imagine, almost all of it is just a crude re-interpretation of what's already been openly stated by the megacorp's Public Relations Department a long time ago. However, the whole ordeal still hurts the image of their partnership with the Hegemony and sows the seeds of distrust among the populace. Normally it wouldn't take long for the production to get shut down and the documentary to be branded as public defamation, but for some unexpected reasons, the process is being a bit too slow, and the reputation of the Conglomerate is yet to be protected adequately. Thus, a more direct approach is required for the time being. \nMake sure the aforementioned filmmaker misses their upcoming interview, and other contractors will take care of the rest. Apply force at your own discretion, if needed of course\".",
@@ -1792,7 +1792,7 @@
     "target_elite_skills": -1,
     "target_skill_preference": "GENERIC",
     "fleet_name": "Zanzin Studios Camerata",
-    "fleet_faction": "Hegemony",
+    "fleet_faction": "hegemony",
     "fleet_flagship_variant": "kite_Stock_actual",
     "fleet_flagship_name": "Long Take",
     "fleet_flagship_recoverable": true,
@@ -1907,6 +1907,7 @@
 		"location_defaultToAnyEntity": true
 	},
 	  "histidine_missile": {
+        "trigger_marketFaction_any": ["independent"],
         "trigger_min_fleet_size": 50,
         "job_name": "Reject modernity, embrace tradition",
         "job_description": "We represent an association of missile manufacturers in the Sector, producing classics such as the Harpoon MRM (the Sector's most popular anti-ship missile) and the Reaper-class torpedo (\"destructive power still unmatched after 200 cycles\").\n\nUnfortunately our market success does not extend to the Persean League, where a gens-owned monopoly enjoys exclusive supply of the newfangled \"==directed-energy missiles==\" to the Fleet Armamentarium. We wish to correct this anti-competitive state of affairs, and we believe an opportunity for this has arisen.\n\nReliable intelligence places a Fleet detachment from Kazeron in orbit around ==$location==, doing what Reynard Hannan's League does best: shaking down independent traffic in a blatant intimidation attempt to extract trade concessions. Take out this fleet and show the Armamentarium that its fancy lightshows are not all they're cracked up to be. This should give us a toe in the door to negotiate a more level playing field for our products.",
